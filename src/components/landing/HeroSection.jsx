@@ -1,6 +1,5 @@
 import { motion } from 'framer-motion';
-
-const HERO_IMG = 'https://media.base44.com/images/public/69cf772614dd20a429b57d9c/0816a27ec_generated_e8037e19.png';
+import instructorPhoto from '../../../images/instructor.jpg';
 
 export default function HeroSection() {
   return (
@@ -88,7 +87,7 @@ export default function HeroSection() {
         >
           <div className="relative aspect-[3/4] max-w-md mx-auto lg:max-w-none overflow-hidden rounded-2xl">
             <img
-              src={HERO_IMG}
+              src={instructorPhoto}
               alt="Anna Nguyen — PTE Core Instructor, editorial portrait"
               className="w-full h-full object-cover"
             />
