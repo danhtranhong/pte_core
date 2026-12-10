@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import instructorPhoto from '../../../images/instructor.jpg';
+// import instructorPhoto from '../../../images/instructor.jpg'; local files only for testing 
 
 export default function HeroSection() {
   return (
@@ -87,7 +87,7 @@ export default function HeroSection() {
         >
           <div className="relative aspect-[3/4] max-w-md mx-auto lg:max-w-none overflow-hidden rounded-2xl">
             <img
-              src={instructorPhoto}
+              src={'https://drive.google.com/thumbnail?id=1Kt2Fyn0YBA3lMs5U2uq78a5IKFwF7uWT&sz=w2000'}
               alt="Anna Nguyen — PTE Core Instructor, editorial portrait"
               className="w-full h-full object-cover"
             />
