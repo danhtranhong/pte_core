@@ -28,6 +28,16 @@ export default function ReviewCard({ review, index }) {
           </div>
         ))}
       </dl>
+      {review.resultImage && (
+        <a href={review.resultImage} target="_blank" rel="noreferrer" aria-label={`View ${review.name}'s test result in a new tab`}>
+          <img
+            src={review.resultImage}
+            alt={`PTE Core score report for ${review.name}`}
+            loading="lazy"
+            className="h-auto w-full rounded-md border border-border"
+          />
+        </a>
+      )}
       <blockquote className="text-sm">{review.testimonial}</blockquote>
       <p className="mt-auto text-sm text-muted-foreground">
         <span className="font-semibold">Anna&rsquo;s feedback</span>
