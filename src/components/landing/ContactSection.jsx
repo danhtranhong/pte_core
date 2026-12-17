@@ -20,7 +20,7 @@ const LINKS = [
     icon: Calendar,
     label: 'Book Appointment',
     description: 'Schedule a free 15-minute consultation session.',
-    href: 'https://calendly.com/annanguyen-pte',
+    href: 'https://calendly.com/trang-nuyn/ptecore30min-freeconsultation',
     hoverBg: 'hover:bg-emerald-50',
   },
 ];
