@@ -13,7 +13,7 @@ const LINKS = [
     icon: Mail,
     label: 'Email',
     description: 'Reach out directly for course enquiries and support.',
-    href: 'mailto:anna.nguyen.pte@gmail.com',
+    href: 'mailto:trang.nuyn@gmail.com',
     hoverBg: 'hover:bg-orange-50',
   },
   {
